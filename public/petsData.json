@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+    "image": "https://i.postimg.cc/CMQhDt31/lovovna-Jp-QM19m-WLXA-unsplash.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Paw & Nose Moisturizing Treatment",
+    "providerName": "FurWell Pet Spa",
+    "providerEmail": "care@furwellspa.com",
+    "price": 18,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "Hydrating balm treatment for dry paws and noses to prevent cracks during winter.",
+    "image": "https://i.postimg.cc/rF28QWpF/hayffield-l-ZVd-Zw2p08y4-unsplash.jpg",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Warm Bedding Setup Service",
+    "providerName": "CozyPaws Care",
+    "providerEmail": "support@cozypaws.com",
+    "price": 40,
+    "rating": 4.8,
+    "slotsAvailable": 5,
+    "description": "We provide insulated bedding and heating pads for your pets to ensure warm, cozy nights.",
+    "image": "https://i.postimg.cc/YS0khzXH/seongjin-park-is-Cvwn-IXD4o-unsplash.jpg",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Winter Nutrition Consultation",
+    "providerName": "PetWell Nutrition",
+    "providerEmail": "consult@petwell.com",
+    "price": 30,
+    "rating": 4.6,
+    "slotsAvailable": 3,
+    "description": "Personalized meal planning to boost your pet’s immunity and energy levels in cold weather.",
+    "image": "https://i.postimg.cc/QM9P244d/ayla-verschueren-Qvbr5Uxgz-Q-unsplash.jpg",
+    "category": "Health"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Snow Walk Safety Training",
+    "providerName": "HappyTail Trainers",
+    "providerEmail": "info@happytailtrainers.com",
+    "price": 35,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Professional training to teach your pet how to walk safely on snow and ice-covered areas.",
+    "image": "https://i.postimg.cc/SRygxDr7/sihang-chen-5Plfa-AG-VPA-unsplash.jpg",
+    "category": "Training"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Heated Pet Cabin Rental",
+    "providerName": "WarmWhiskers HomeCare",
+    "providerEmail": "contact@warmwhiskers.com",
+    "price": 50,
+    "rating": 5.0,
+    "slotsAvailable": 1,
+    "description": "Rent a cozy, heated pet cabin designed for winter comfort — perfect for both cats and dogs.",
+    "image": "https://i.postimg.cc/x84LVRFj/roman-skrypnyk-IByrb-YOsk-V4-unsplash.jpg",
+    "category": "Accommodation"
+  }
+]

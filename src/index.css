@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark ---prefersdark;
+}
+
+a.active{
+  @apply bg-green-100 text-green-500 font-semibold 
+}
+
+ input:-webkit-autofill {
+  -webkit-text-fill-color: #140e0e !important; /* autofill হলে টেক্সটের রঙ কালো রাখে */
+  -webkit-box-shadow: 0 0 0px 1000px #e9d5ff10 inset !important; /* ব্যাকগ্রাউন্ড একই রঙে রাখে */
+  transition: background-color 9999s ease-in-out 0s;
+}
+ /* input::placeholder {
+  color: #d8b4fe; Tailwind color: purple-300
+}
+input:focus::placeholder {
+  color: #d8b4fe;
+} */
