@@ -59,8 +59,8 @@ It provides an easy-to-use interface for managing pet-related information and se
 **1️⃣ Clone the project**
 
 <ul>
-<li>git clone https://github.com/hsagor703/your-repo-name.</li>
-<li>cd your-repo-name</li>
+<li>(https://github.com/hsagor703/pet-care)</li>
+<li>cd pet-care</li>
 </ul>
 
 **2️⃣ Install dependencies**
@@ -73,11 +73,11 @@ It provides an easy-to-use interface for managing pet-related information and se
 <ul>
 <li>Create a .env file in the project root:</li>
 <li>
-VITE_apiKey=AIzaSyDDi6InIv5c2Xnp9dNV6wM8XEL5qMSg-Jo
-VITE_authDomain=assignment-9-pet-care.firebaseapp.com
-VITE_projectId=assignment-9-pet-care
-VITE_storageBucket=assignment-9-pet-care.firebasestorage.app
-VITE_messagingSenderId=308934340397
-VITE_appId=1:308934340397:web:88c8219f850c73fc37eda
+VITE_apiKey=AIzaSyDDi6InIv5c2Xnp9dNV6wM8XEL5qMSg-Jo <br/>
+VITE_authDomain=assignment-9-pet-care.firebaseapp.com <br/>
+VITE_projectId=assignment-9-pet-care <br/>
+VITE_storageBucket=assignment-9-pet-care.firebasestorage.app <br/>
+VITE_messagingSenderId=308934340397 <br/>
+VITE_appId=1:308934340397:web:88c8219f850c73fc37eda <br/>
 </li>
 </ul>
