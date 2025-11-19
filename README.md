@@ -18,13 +18,13 @@ It provides an easy-to-use interface for managing pet-related information and se
 ---
 
 ## 🌐 Live URL
-
-[Live Demo](https://assignment-9-pet-care.web.app/)
-
+```
+https://assignment-9-pet-care.web.app/
+```
 ## 🚀 Github Repository Link
-
-1. https://github.com/programming-hero-web-course2/b12-a9-firesheild-hsagor703
-
+```
+https://github.com/hsagor703/pet-care
+```
 ---
 
 ## ⚙️ Key Features
@@ -54,30 +54,69 @@ It provides an easy-to-use interface for managing pet-related information and se
 
 ---
 
-## 🔧 Setup Instructions (React + Firebase)
 
-**1️⃣ Clone the project**
+  ## Instructions to Run the Project Locally
 
-<ul>
-<li>(https://github.com/hsagor703/pet-care)</li>
-<li>cd pet-care</li>
-</ul>
+1. **Clone the repository**:
+    ```bash
+    git clone https://github.com/hsagor703/pet-care
+    ```
 
-**2️⃣ Install dependencies**
+2. **Navigate to the project directory**:
+    ```bash
+    cd pet-care
+    ```
 
-<ul>
-<li>npm install</li>
-</ul>
+3. **Install dependencies**:
+    ```bash
+    npm install
+    ```
 
-**4️⃣ Firebase config**
-<ul>
-<li>Create a .env file in the project root:</li>
-<li>
-VITE_apiKey=AIzaSyDDi6InIv5c2Xnp9dNV6wM8XEL5qMSg-Jo <br/>
-VITE_authDomain=assignment-9-pet-care.firebaseapp.com <br/>
-VITE_projectId=assignment-9-pet-care <br/>
-VITE_storageBucket=assignment-9-pet-care.firebasestorage.app <br/>
-VITE_messagingSenderId=308934340397 <br/>
-VITE_appId=1:308934340397:web:88c8219f850c73fc37eda <br/>
-</li>
-</ul>
+4. **Set up environment variables**:  
+    Create a `.env` file in the root directory and include the following variables:
+    ```
+   VITE_apiKey=AIzaSyDDi6InIv5c2Xnp9dNV6wM8XEL5qMSg-Jo 
+   VITE_authDomain=assignment-9-pet-care.firebaseapp.com
+   VITE_projectId=assignment-9-pet-care
+   VITE_storageBucket=assignment-9-pet-care.firebasestorage.app 
+   VITE_messagingSenderId=308934340397
+   VITE_appId=1:308934340397:web:88c8219f850c73fc37eda
+   
+    ```
+
+## dependencies List
+
+**dependencies**
+ ```
+    "dependencies": {
+    "@tailwindcss/vite": "^4.1.15",
+    "aos": "^2.3.4",
+    "firebase": "^12.4.0",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.546.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hot-toast": "^2.6.0",
+    "react-icons": "^5.5.0",
+    "react-loading": "^2.0.3",
+    "react-router": "^7.9.4",
+    "react-toastify": "^11.0.5",
+    "tailwindcss": "^4.1.15"
+  },
+```
+    
+**devDependencies**:
+```
+  "devDependencies": {
+  "@eslint/js": "^9.36.0",
+  "@types/react": "^19.1.16",
+  "@types/react-dom": "^19.1.9",
+  "@vitejs/plugin-react": "^5.0.4",
+  "daisyui": "^5.3.7",
+  "eslint": "^9.36.0",
+  "eslint-plugin-react-hooks": "^5.2.0",
+  "eslint-plugin-react-refresh": "^0.4.22",
+  "globals": "^16.4.0",
+  "vite": "^7.1.7"
+}    
+```
